@@ -14,7 +14,7 @@ export default function App() {
     
     if (url) {
       formData.append('url', url);
-      const res = await fetch('https://your-backend-name.onrender.com/api/scan/url', {
+      const res = await fetch('https://guardrail-backend-5moj.onrender.com/api/scan/url', {
         method: 'POST',
         body: formData
       });
